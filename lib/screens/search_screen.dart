@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../services/spotify_service.dart';
-import '../models/artists.dart'; // Using your exact file name
+import '../models/artists.dart';
 import 'detail_screen.dart';
 
 class SearchScreen extends StatefulWidget {
@@ -25,7 +25,6 @@ class _SearchScreenState extends State<SearchScreen> {
 
   void _runSearch(String query) {
     setState(() {
-      // 2. Pass only 1 argument (query) to match your service function
       if (query.isEmpty) {
         _searchResults = [];
       } else {
